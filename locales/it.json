@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "LUMERA® — Aesthetic Solutions",
+    "description": "LUMERA® Aesthetic Solutions — scopri le collezioni Meso Serum e Peeling."
+  },
+  "brand": {
+    "name": "LUMERA®",
+    "descriptor": "AESTHETIC SOLUTIONS"
+  },
+  "nav": {
+    "menu": "Menu",
+    "openMenu": "Apri il menu",
+    "closeMenu": "Chiudi il menu",
+    "mesoSerum": "Meso Serum",
+    "peeling": "Peeling",
+    "contact": "Contatti",
+    "skipToContent": "Vai al contenuto"
+  },
+  "lang": {
+    "label": "Lingua",
+    "en": "English",
+    "it": "Italiano"
+  },
+  "hero": {
+    "cta": "Scopri la collezione"
+  },
+  "categories": {
+    "meso-serum": {
+      "title": "MESO SERUM",
+      "imageAlt": "Meso Serum — prodotto {n}"
+    },
+    "peeling": {
+      "title": "PEELING",
+      "imageAlt": "Peeling — prodotto {n}"
+    }
+  },
+  "viewer": {
+    "close": "Chiudi",
+    "previous": "Immagine precedente",
+    "next": "Immagine successiva",
+    "dialogLabel": "Visualizzatore immagini del prodotto",
+    "counter": "{current} / {total}"
+  },
+  "status": {
+    "loading": "Caricamento in corso…",
+    "error": "Non è stato possibile caricare la collezione. Riprova più tardi."
+  },
+  "footer": {
+    "contactUs": "CONTATTACI",
+    "addressLabel": "Indirizzo",
+    "hoursLabel": "Orari di apertura",
+    "hours": "Dal lunedì al venerdì: 09:00 – 18:00 (GMT+1)",
+    "emailLabel": "Email",
+    "phoneLabel": "Telefono",
+    "whatsappLabel": "WhatsApp",
+    "wechatLabel": "WeChat",
+    "backToTop": "Torna su"
+  },
+  "product": {
+    "priceAria": "Prezzo: {price} dollari statunitensi"
+  }
+}

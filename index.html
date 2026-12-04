@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LUMERA® — Aesthetic Solutions</title>
+<meta name="description" content="LUMERA® Aesthetic Solutions — discover the Meso Serum and Peeling collections.">
+<meta name="theme-color" content="#F5F6F8">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="nav.skipToContent"></a>
+<header class="bar" id="bar"><div class="bar-in">
+  <a class="logo" href="#top" aria-label="LUMERA"><img src="img/logo.png" alt="LUMERA"></a>
+  <nav class="nav" id="nav" data-i18n-aria="nav.menu">
+    <a href="#meso-serum" data-cat="meso-serum" data-i18n="nav.mesoSerum" hidden></a>
+    <a href="#peeling" data-cat="peeling" data-i18n="nav.peeling" hidden></a>
+    <a href="#contact" data-i18n="nav.contact"></a>
+  </nav>
+  <div class="lang" role="group" data-i18n-aria="lang.label">
+    <button type="button" data-lang="en" aria-pressed="true">EN</button><span aria-hidden="true">|</span><button type="button" data-lang="it" aria-pressed="false">IT</button>
+  </div>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+</div></header>
+
+<main id="main">
+  <section class="hero" id="top"><div class="wrap">
+    <h1 class="hero-t"><span class="ln"><span>AESTHETIC</span></span><span class="ln"><span>SOLUTIONS</span></span></h1>
+    <div class="rule"></div>
+    <a class="cta" href="#meso-serum" data-i18n="hero.cta"></a>
+  </div></section>
+  <div id="collections"></div>
+  <p id="status" role="status"></p>
+</main>
+
+<footer class="foot" id="contact"><div class="wrap foot-in">
+  <div>
+    <p class="fb">LUMERA®</p>
+    <p class="fd">AESTHETIC SOLUTIONS</p>
+  </div>
+  <div>
+    <h2 data-i18n="footer.contactUs"></h2>
+    <dl>
+      <div><dt data-i18n="footer.addressLabel"></dt><dd><address>Regus - Milan, Galleria Vittorio Emanuele,<br>Via Giuseppe Mengoni, 4, 20121 Milano MI, Italy</address></dd></div>
+      <div><dt data-i18n="footer.hoursLabel"></dt><dd data-i18n="footer.hours"></dd></div>
+      <div><dt data-i18n="footer.emailLabel"></dt><dd><a href="lumeraitalian@gmail.com">contact@e-fillers.com</a></dd></div>
+      <div><dt data-i18n="footer.phoneLabel"></dt><dd><a href="tel:+390236595377">(+39) 02 3659 5377</a><br>(+39) 02 E - FILLERS</dd></div>
+      <div><dt data-i18n="footer.whatsappLabel"></dt><dd><a href="https://wa.me/393471234567" target="_blank" rel="noopener">(+39) 347 123 4567</a></dd></div>
+      <div><dt data-i18n="footer.wechatLabel"></dt><dd>(+39) 347 123 4567</dd></div>
+    </dl>
+    <a class="top" href="#top" data-i18n="footer.backToTop"></a>
+  </div>
+</div></footer>
+
+<div class="vw" id="vw" role="dialog" aria-modal="true" data-i18n-aria="viewer.dialogLabel" aria-hidden="true">
+  <button class="vb vx" type="button" data-i18n-aria="viewer.close"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <button class="vb vp" type="button" data-i18n-aria="viewer.previous"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1"><path d="M15 4l-8 8 8 8"/></svg></button>
+  <button class="vb vn" type="button" data-i18n-aria="viewer.next"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1"><path d="M9 4l8 8-8 8"/></svg></button>
+  <figure><img alt=""><figcaption><span class="vname"></span><span class="vprice"></span><small class="vcount"></small></figcaption></figure>
+</div>
+<script src="script.js" defer></script>
+</body>
+</html>

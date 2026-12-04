@@ -1,0 +1,88 @@
+{
+  "categories": {
+    "meso-serum": [
+      {
+        "file": "LUMERA ANTI_acne - 30.jpg",
+        "src": "img/meso-serum/LUMERA%20ANTI_acne%20-%2030.jpg",
+        "brand": "LUMERA",
+        "name": "Anti acne",
+        "title": "LUMERA ANTI_acne",
+        "price": 30,
+        "currency": "USD"
+      },
+      {
+        "file": "LUMERA ANTI_AGING - 30.jpg",
+        "src": "img/meso-serum/LUMERA%20ANTI_AGING%20-%2030.jpg",
+        "brand": "LUMERA",
+        "name": "Anti Aging",
+        "title": "LUMERA ANTI_AGING",
+        "price": 30,
+        "currency": "USD"
+      },
+      {
+        "file": "LUMERA ANTI_Scar - 30.jpg",
+        "src": "img/meso-serum/LUMERA%20ANTI_Scar%20-%2030.jpg",
+        "brand": "LUMERA",
+        "name": "Anti Scar",
+        "title": "LUMERA ANTI_Scar",
+        "price": 30,
+        "currency": "USD"
+      },
+      {
+        "file": "LUMERA Binky Lips - 30.jpg",
+        "src": "img/meso-serum/LUMERA%20Binky%20Lips%20-%2030.jpg",
+        "brand": "LUMERA",
+        "name": "Binky Lips",
+        "title": "LUMERA Binky Lips",
+        "price": 30,
+        "currency": "USD"
+      },
+      {
+        "file": "LUMERA Exo AMBER - 50.jpg",
+        "src": "img/meso-serum/LUMERA%20Exo%20AMBER%20-%2050.jpg",
+        "brand": "LUMERA",
+        "name": "Exo Amber",
+        "title": "LUMERA Exo AMBER",
+        "price": 50,
+        "currency": "USD"
+      },
+      {
+        "file": "LUMERA Exo YAQOOT - 50.jpg",
+        "src": "img/meso-serum/LUMERA%20Exo%20YAQOOT%20-%2050.jpg",
+        "brand": "LUMERA",
+        "name": "Exo Yaqoot",
+        "title": "LUMERA Exo YAQOOT",
+        "price": 50,
+        "currency": "USD"
+      },
+      {
+        "file": "LUMERA Hyaluroo - 30.jpg",
+        "src": "img/meso-serum/LUMERA%20Hyaluroo%20-%2030.jpg",
+        "brand": "LUMERA",
+        "name": "Hyaluroo",
+        "title": "LUMERA Hyaluroo",
+        "price": 30,
+        "currency": "USD"
+      },
+      {
+        "file": "LUMERA L_Glutathione - 30.jpg",
+        "src": "img/meso-serum/LUMERA%20L_Glutathione%20-%2030.jpg",
+        "brand": "LUMERA",
+        "name": "L-Glutathione",
+        "title": "LUMERA L_Glutathione",
+        "price": 30,
+        "currency": "USD"
+      },
+      {
+        "file": "LUMERA Skin Booster - 30.jpg",
+        "src": "img/meso-serum/LUMERA%20Skin%20Booster%20-%2030.jpg",
+        "brand": "LUMERA",
+        "name": "Skin Booster",
+        "title": "LUMERA Skin Booster",
+        "price": 30,
+        "currency": "USD"
+      }
+    ],
+    "peeling": []
+  }
+}

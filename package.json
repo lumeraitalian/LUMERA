@@ -1,0 +1,7 @@
+{
+  "name": "lumera",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "products": "node scripts/generate-products.mjs" }
+}
